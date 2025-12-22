@@ -9,9 +9,7 @@ on:
 jobs:
   retag:
     uses: kube-kaptain/buildon-github-actions/.github/workflows/docker-build-retag.yaml@add-docker-build-retag
-    permissions:
-      contents: write
-      packages: write
+    permissions: write-all
     with:
       source-registry: docker.io
       source-image-name: library/alpine
