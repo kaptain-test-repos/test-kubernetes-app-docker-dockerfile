@@ -7,12 +7,8 @@ on:
     branches: [main]
 
 jobs:
-  retag:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/docker-build-retag.yaml@1.0.2
+  dockerfile:
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/docker-build-dockerfile.yaml@add-dockerfile-build-with-squash
     permissions:
       contents: write
       packages: write
-    with:
-      source-registry: docker.io
-      source-image-name: library/alpine
-      source-tag: '3.21'
