@@ -7,8 +7,10 @@ on:
     branches: [main]
 
 jobs:
-  dockerfile:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/docker-build-dockerfile.yaml@add-dockerfile-build-with-squash
+  build:
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.12
     permissions:
       contents: write
       packages: write
+    with:
+      manifest-transport: docker
