@@ -14,4 +14,4 @@ jobs:
       packages: write
       checks: write
     with:
-      manifests-repo-provider-type: docker
+      manifests-repo-provider-type: github-release
