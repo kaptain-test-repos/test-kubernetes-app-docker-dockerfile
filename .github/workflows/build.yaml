@@ -13,4 +13,4 @@ jobs:
       contents: write
       packages: write
     with:
-      manifest-transport: docker
+      manifests-repo-provider-type: docker
