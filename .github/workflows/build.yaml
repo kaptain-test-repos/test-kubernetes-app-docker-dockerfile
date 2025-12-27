@@ -12,5 +12,6 @@ jobs:
     permissions:
       contents: write
       packages: write
+      checks: write
     with:
       manifests-repo-provider-type: docker
