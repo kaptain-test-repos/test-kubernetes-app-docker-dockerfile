@@ -13,20 +13,20 @@ data:
   # Docker
   DOCKER_TAG: ${DOCKER_TAG}  # replaced CORE
   DOCKER_IMAGE_NAME: ${DOCKER_IMAGE_NAME}  # replaced CORE
-  DOCKER_IMAGE_FULL_URI: ${DOCKER_IMAGE_FULL_URI}  # NOT replaced SHOULD have this (but should not use it, not in image field anyway
+  DOCKER_IMAGE_FULL_URI: ${DOCKER_IMAGE_FULL_URI}  # Now working after a fix.... 
 
   # Registry/path
-  TARGET_REGISTRY: ${TARGET_REGISTRY}  # NOT replaced SHOULD have this (but should not be used, not in image field anyway)
-  TARGET_BASE_PATH: ${TARGET_BASE_PATH}  # NOT replaced SHOULD have this (but rarely would be used, sometimes in image field okay, mostly not)
+  TARGET_REGISTRY: ${TARGET_REGISTRY}  # Only with docker build, but alwaos available if so
+  TARGET_BASE_PATH: ${TARGET_BASE_PATH}  # Should be avilable on GHCR due to org getting injected
 
   # Build metadata
-  IS_RELEASE: ${IS_RELEASE}  # NOT replaced SHOULD have this
+  IS_RELEASE: ${IS_RELEASE}  # Available should work
 
   # Manifest outputs
-  MANIFEST_ZIP_PATH: ${MANIFEST_ZIP_PATH}  # NOT replaced NOT SURE - let's see it
-  MANIFEST_ZIP_NAME: ${MANIFEST_ZIP_NAME}  # NOT replaced SHOULD have this
-  MANIFEST_URI: ${MANIFEST_URI}  # NOT replaced SHOULD have this
-  MANIFEST_PUBLISHED: ${MANIFEST_PUBLISHED}  # NOT replaced NOT is okay
+  MANIFESTS_ZIP_PATH: ${MANIFESTS_ZIP_PATH}    # NOT replaced - internal build detail - useless outside
+  MANIFESTS_ZIP_NAME: ${MANIFESTS_ZIP_NAME}    # Pre computed so should be available
+  MANIFESTS_URI: ${MANIFESTS_URI}              # NOT replaced - not available at the point of sub, so can't be included
+  MANIFESTS_PUBLISHED: ${MANIFESTS_PUBLISHED}  # NOT replaced - not available at the point of sub and useless also
 
   # Image push status
-  DOCKER_IMAGE_PUSHED: ${DOCKER_IMAGE_PUSHED}  # NOT replaced NOT is okay
+  DOCKER_IMAGE_PUSHED: ${DOCKER_IMAGE_PUSHED}  # NOT replaced - not available at the point of sub and useless also
