@@ -8,11 +8,10 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.15
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.16
     permissions:
       contents: write
       packages: write
       checks: write
     with:
       token-name-style: UPPER_SNAKE
-      manifests-repo-provider-type: docker
