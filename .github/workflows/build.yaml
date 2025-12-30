@@ -15,4 +15,4 @@ jobs:
       checks: write
     with:
       token-name-style: UPPER_SNAKE
-      manifests-repo-provider-type: github-release
+      manifests-repo-provider-type: docker
