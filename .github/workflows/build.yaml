@@ -8,10 +8,12 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.16
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.25
     permissions:
       contents: write
       packages: write
       checks: write
     with:
       token-name-style: UPPER_SNAKE
+      block-conventional-commits: true
+      block-slash-containing-branches: true
