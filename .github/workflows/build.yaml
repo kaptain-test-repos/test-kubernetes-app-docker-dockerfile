@@ -17,3 +17,4 @@ jobs:
       token-name-style: UPPER_SNAKE
       block-conventional-commits: true
       block-slash-containing-branches: true
+
