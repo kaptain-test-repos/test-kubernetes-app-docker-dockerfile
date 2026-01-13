@@ -8,12 +8,14 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.40
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.0.42
     permissions:
       contents: write
       packages: write
       checks: write
     with:
       token-name-style: UPPER_SNAKE
-      block-conventional-commits: true
-      block-slash-containing-branches: true
+      qc-block-conventional-commits: true
+      qc-block-slash-containing-branches: true
+      kubernetes-serviceaccount-generation-enabled: true
+      kubernetes-serviceaccount-additional-annotations: 'eks.amazonaws.com/role-arn=arn:aws:iam::${AWS_ACCOUNT_ID}:role/${ENVIRONMENT}-${PROJECT_NAME}'
