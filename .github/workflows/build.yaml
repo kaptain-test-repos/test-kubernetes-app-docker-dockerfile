@@ -8,7 +8,7 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@71960df3f419d468a59e0e67b968ba44f55b7c9c
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@fix-and-improve-various-things-another-overhaul-already
     permissions:
       contents: write
       packages: write
