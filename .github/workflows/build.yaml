@@ -8,7 +8,7 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@fix-docker-builds-using-podman
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@add-commit-data-extraction-and-publishing-upgrade-versions-and-naming-build-and-improve-docker-push-handling
     permissions:
       contents: write
       packages: write
