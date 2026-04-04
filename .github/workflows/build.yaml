@@ -8,17 +8,8 @@ on:
 
 jobs:
   build:
-    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@multi-platform-builds-and-other-fixes-and-improvements
+    uses: kube-kaptain/buildon-github-actions/.github/workflows/kubernetes-app-docker-dockerfile.yaml@1.1.1
     permissions:
       contents: write
       packages: write
       checks: write
-    with:
-      docker-platform: 'linux/amd64,linux/arm64'
-      dockerfile-sub-path-linux-amd64: "src/docker"
-      dockerfile-sub-path-linux-arm64: "src/docker"
-      token-name-style: UPPER_SNAKE
-      qc-block-conventional-commits: true
-      qc-block-slash-containing-branches: true
-      kubernetes-serviceaccount-generation-enabled: true
-      kubernetes-serviceaccount-additional-annotations: 'eks.amazonaws.com/role-arn=arn:aws:iam::${AWS_ACCOUNT_ID}:role/${ENVIRONMENT}-${PROJECT_NAME}'
