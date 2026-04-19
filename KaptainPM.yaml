@@ -1,4 +1,4 @@
-apiVersion: kaptain.org/1.7
+apiVersion: kaptain.org/1.14
 kind: kubernetes-app-docker-dockerfile
 
 spec:
