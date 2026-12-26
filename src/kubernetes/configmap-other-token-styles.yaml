@@ -1,0 +1,12 @@
+# Tokens in every style but this project's own, which is shell delimiters with
+# UPPER_SNAKE names. None of them may be substituted: the build has to leave
+# each exactly as it is written here.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ${PROJECT_NAME}-other-token-styles
+data:
+  shell-pascal: ${ProjectName}
+  shell-kebab: ${project-name}
+  shell-snake: ${project_name}
+  mustache-upper-snake: "{{ PROJECT_NAME }}"
